@@ -1,0 +1,1 @@
+> [Wiki](Home) ▸ [[API Reference]] ▸ [[Scales]] ▸ **Finance Time Scales**
